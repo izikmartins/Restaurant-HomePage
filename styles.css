@@ -1,0 +1,94 @@
+body{
+    background-color: #EDEFEE;
+    font-family: 'Markazi text', serif;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+header img {
+    width: 300px;
+    height:100px;
+}
+footer img {
+     width: 50px;
+    height:50px;
+}
+h1{
+    font-size: 3rem;
+   
+
+}
+h2{
+    font-size:1.5rem;
+}
+.arrangeH2{
+     display: flex;
+  flex-direction: column; /* Stacks elements vertically */
+  align-items: center;    /* Centers them horizontally */
+  text-align: center;     /* Centers the text inside h2 and p */
+  padding: 20px;
+}
+.arrangeH2 img {
+  max-width: 100%;        /* Prevents image from overflowing */
+  height: auto;
+  mix-blend-mode: multiply;
+}
+header > img{
+    display:block;
+    margin-left: auto;
+    margin-right: auto
+}
+
+nav ul{
+    list-style: none;
+    text-align: center;
+    border-radius:10px;
+    background-color: rgb(73, 34, 34);    
+}
+
+nav li{
+    display: inline-block;
+    margin:5px;
+    
+    
+}
+
+li a {
+    color: rgb(225, 223, 223);
+    text-decoration: none;
+}
+
+section{
+    display: flex;
+    
+    
+}
+article{
+    flex: 1;
+    margin: 8px;
+    background-color: antiquewhite;
+    border-radius: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+}
+.discount{
+background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("food.jpg");
+background-size: 110%;
+background-position: center;
+color:aliceblue;
+
+ 
+}
+
+footer{
+    display: flex;
+}
+div{
+    flex:1;
+}
+
+div img{
+    margin-top:10px;
+}
